@@ -29,6 +29,7 @@ public class MenuItem {
     @Column(name = "available_quantity", nullable = false)
     private Integer availableQuantity;
 
+    @Builder.Default
     @Column(nullable = false)
     private Boolean available = true;
 
